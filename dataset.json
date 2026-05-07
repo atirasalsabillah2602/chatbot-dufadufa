@@ -1,0 +1,37 @@
+[
+  {
+    "intent": "buat_ktp",
+    "keywords": ["ktp", "kartu tanda penduduk", "buat ktp", "urus ktp"],
+    "response": "Untuk membuat KTP, silakan siapkan:\n1. Fotokopi Kartu Keluarga (KK)\n2. Surat pengantar dari RT/RW\n3. Datang ke kantor kelurahan Senin-Jumat pukul 08.00-14.00 WITA."
+  },
+  {
+    "intent": "buat_kk",
+    "keywords": ["kk", "kartu keluarga", "buat kk", "urus kk"],
+    "response": "Untuk membuat Kartu Keluarga (KK), siapkan dokumen:\n1. Surat nikah/cerai\n2. KTP kepala keluarga\n3. Surat pindah (jika pindahan)\nSilakan datang ke kantor kelurahan pada jam kerja."
+  },
+  {
+    "intent": "jam_operasional",
+    "keywords": ["jam", "buka", "tutup", "operasional", "jam buka", "jam kerja"],
+    "response": "Kantor Kelurahan Dufa-Dufa buka:\nSenin - Jumat: 08.00 - 14.00 WITA\nSabtu & Minggu: Tutup"
+  },
+  {
+    "intent": "surat_pengantar",
+    "keywords": ["surat pengantar", "surat keterangan", "pengantar", "surat"],
+    "response": "Untuk mengurus surat pengantar:\n1. Minta surat dari RT/RW terlebih dahulu\n2. Bawa ke kantor kelurahan beserta KTP\n3. Proses selesai dalam 1 hari kerja."
+  },
+  {
+    "intent": "kegiatan_kelurahan",
+    "keywords": ["kegiatan", "acara", "agenda", "program", "pengumuman"],
+    "response": "Untuk informasi kegiatan terbaru Kelurahan Dufa-Dufa, silakan kunjungi kantor kelurahan atau tanyakan langsung kepada petugas."
+  },
+  {
+    "intent": "aspirasi",
+    "keywords": ["komplain", "keluhan", "saran", "aspirasi", "kritik", "kecewa", "tidak puas", "usul"],
+    "response": "Terima kasih atas aspirasi Anda. Pesan Anda telah kami terima dan akan disampaikan kepada petugas kelurahan. Kami akan terus berusaha meningkatkan pelayanan."
+  },
+  {
+    "intent": "salam",
+    "keywords": ["halo", "hai", "hello", "selamat pagi", "selamat siang", "selamat sore", "assalamu"],
+    "response": "Halo! Selamat datang di Chatbot Layanan Kelurahan Dufa-Dufa.\nSaya siap membantu Anda mendapatkan informasi seputar layanan kelurahan."
+  }
+]
