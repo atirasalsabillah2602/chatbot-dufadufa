@@ -1,10 +1,14 @@
+from dotenv import load_dotenv
+load_dotenv()
+
 import json
 import re
+import os
 from twilio.rest import Client
 
 # Twilio credentials
-ACCOUNT_SID = 'ACa2a6253d2dea6fdf4f75df2e65ec3d61'
-AUTH_TOKEN = '9408917b93b2b1386af924d6aada8b91'
+ACCOUNT_SID = os.environ.get("ACCOUNT_SID")
+AUTH_TOKEN = os.environ.get("AUTH_TOKEN")
 TWILIO_WA_NUMBER = 'whatsapp:+14155238886'
 KELURAHAN_WA_NUMBER = 'whatsapp:+6285314721355'
 
@@ -48,7 +52,6 @@ def get_response(user_input):
             best_match = intent_data
 
     if best_match and best_score > 0:
-        # Kalau intent aspirasi, kirim notif WA ke kelurahan
         if best_match["intent"] == "aspirasi":
             kirim_wa_aspirasi(user_input)
         return best_match["response"]
@@ -63,5 +66,5 @@ def get_response(user_input):
             "- Penyampaian aspirasi\n\n"
             "Untuk pertanyaan lainnya, silakan hubungi langsung\n"
             "📍 Kantor Kelurahan Dufa-Dufa\n"
-            "🕐 Senin–Jumat, 08.00–14.00 WIT"
+            "🕐 Senin–Jumat, 08.00–14.00 WITA"
         )
