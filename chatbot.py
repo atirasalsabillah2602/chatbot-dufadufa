@@ -7,8 +7,8 @@ import os
 from twilio.rest import Client
 
 # Twilio credentials
-ACCOUNT_SID = "ACa2a6253d2dea6fdf4f75df2e65ec3d61"
-AUTH_TOKEN = "24a995c527ddc9aa1a7e6b636c151c62"
+ACCOUNT_SID = os.environ.get("ACCOUNT_SID", "ACa2a6253d2dea6fdf4f75df2e65ec3d61")
+AUTH_TOKEN = os.environ.get("AUTH_TOKEN", "24a995c527ddc9aa1a7e6b636c151c62")
 TWILIO_WA_NUMBER = 'whatsapp:+14155238886'
 KELURAHAN_WA_NUMBER = 'whatsapp:+6285314721355'
 
