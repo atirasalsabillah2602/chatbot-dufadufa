@@ -66,5 +66,5 @@ def get_response(user_input):
             "- Penyampaian aspirasi\n\n"
             "Untuk pertanyaan lainnya, silakan hubungi langsung\n"
             "📍 Kantor Kelurahan Dufa-Dufa\n"
-            "🕐 Senin–Jumat, 08.00–14.00 WITA"
+            "🕐 Senin–Jumat, 08.00–14.00 WIT"
         )
